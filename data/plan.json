@@ -233,6 +233,581 @@
       "expected_time": "0:37:30",
       "shoe": "ASICS Nimbus 27",
       "notes": "Todo fácil, 7:30 o más lento. Máximo 5 km: si sientes los isquios antes del km 5, termina ahí. Solo si el martes y los días siguientes amanecen sin molestia."
+    },
+    {
+      "date": "2026-12-02",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Rodaje",
+      "title": "Rodaje suave 3.5 km",
+      "distance_km": 3.5,
+      "pace_target": "7:30",
+      "expected_time": "0:26:15",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Solo si la rodilla izquierda amanece en 0–1/10 al doblar y al apoyar. Si no, camina 30' y lo pasas al domingo. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-04",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "Tirada larga",
+      "title": "Larga 5 km",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Todo fácil, continuo; si la rodilla pide pausa, camina 1' y sigue. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Rodaje",
+      "title": "Rodaje suave 4 km",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Rodaje + rectas",
+      "title": "Rodaje suave 4 km + 4×20\" rectas",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Garmin: 3.5 km fáciles → 4×(20\" rectas relajadas + 40\" caminando) → trote suave para cerrar. Las rectas son rápidas pero sueltas, sin tensión; si la rodilla se hace notar, sáltalas. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-11",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2026-12-13",
+      "type": "Tirada larga",
+      "title": "Larga 6 km",
+      "distance_km": 6,
+      "pace_target": "7:30",
+      "expected_time": "0:45:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Siempre fácil; termina sintiendo que pudiste hacer más. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Rodaje",
+      "title": "Rodaje suave 4 km",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Calidad",
+      "title": "Progresivo 5 km: 3 km fáciles + 2 km de 7:15 a 6:50",
+      "distance_km": 5,
+      "pace_target": "7:00",
+      "expected_time": "0:35:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Garmin: 3 km fáciles (7:30) → 2 km progresivos de 7:15 a 6:50 (FC hasta 158) → camina 3' para enfriar. Calidad controlada: sensación de 'cómodamente duro', sin sprint. Primera sesión con ritmo; si todo va bien, es la puerta a los bloques. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2026-12-20",
+      "type": "Tirada larga",
+      "title": "Larga 7 km",
+      "distance_km": 7,
+      "pace_target": "7:30",
+      "expected_time": "0:52:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Siempre fácil. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Rodaje",
+      "title": "Rodaje suave 4 km",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Semana de descarga: muy fácil. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "Rodaje + rectas",
+      "title": "Rodaje suave 4 km + 4×20\" rectas",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Garmin: 3.5 km fáciles → 4×(20\" rectas relajadas + 40\" caminando) → trote suave para cerrar. Las rectas son rápidas pero sueltas, sin tensión; si la rodilla se hace notar, sáltalas. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-25",
+      "type": "Fuerza",
+      "title": "Piernas suaves, versión de mantenimiento",
+      "duration_min": 18,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo. Una serie menos que la semana anterior."
+    },
+    {
+      "date": "2026-12-27",
+      "type": "Tirada larga",
+      "title": "Larga 6 km",
+      "distance_km": 6,
+      "pace_target": "7:30",
+      "expected_time": "0:45:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Descarga: baja el volumen para asimilar. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Rodaje",
+      "title": "Rodaje suave 5 km",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2026-12-30",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2026-12-31",
+      "type": "Calidad",
+      "title": "Calidad 5 km: 3×5' zona 3 baja",
+      "distance_km": 5,
+      "pace_target": "7:00",
+      "expected_time": "0:36:00",
+      "shoe": "Adidas Adizero Boston 13",
+      "notes": "Garmin: 1 km fácil → 3×(5' zona 3 baja FC 158–165 + 2' fácil) → 1 km fácil. Calidad controlada: sensación de 'cómodamente duro', sin sprint. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: Adidas Adizero Boston 13."
+    },
+    {
+      "date": "2027-01-01",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2027-01-03",
+      "type": "Tirada larga",
+      "title": "Larga 8 km",
+      "distance_km": 8,
+      "pace_target": "7:30",
+      "expected_time": "1:00:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Siempre fácil. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-05",
+      "type": "Rodaje",
+      "title": "Rodaje suave 5 km",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-06",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2027-01-07",
+      "type": "Calidad",
+      "title": "Calidad 6 km: 3×6' zona 3 baja",
+      "distance_km": 6,
+      "pace_target": "7:00",
+      "expected_time": "0:42:36",
+      "shoe": "Adidas Adizero Boston 13",
+      "notes": "Garmin: 1.5 km fáciles → 3×(6' zona 3 baja FC 158–165 + 2' fácil) → 1 km fácil. Calidad controlada: sensación de 'cómodamente duro', sin sprint. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: Adidas Adizero Boston 13."
+    },
+    {
+      "date": "2027-01-08",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2027-01-10",
+      "type": "Tirada larga",
+      "title": "Larga 9 km",
+      "distance_km": 9,
+      "pace_target": "7:30",
+      "expected_time": "1:07:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Siempre fácil. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-12",
+      "type": "Rodaje",
+      "title": "Rodaje suave 5 km",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-13",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2027-01-14",
+      "type": "Calidad",
+      "title": "Calidad 6 km: 2×12' ritmo sostenido",
+      "distance_km": 6,
+      "pace_target": "7:00",
+      "expected_time": "0:42:00",
+      "shoe": "Adidas Adizero Boston 13",
+      "notes": "Garmin: 1.5 km fáciles → 2×(12' ritmo sostenido FC 160–168 + 3' fácil) → 1 km fácil. Calidad controlada: sensación de 'cómodamente duro', sin sprint. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: Adidas Adizero Boston 13."
+    },
+    {
+      "date": "2027-01-15",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2027-01-17",
+      "type": "Tirada larga",
+      "title": "Larga 11 km",
+      "distance_km": 11,
+      "pace_target": "7:30",
+      "expected_time": "1:22:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Siempre fácil; con pausas de caminata si hace falta. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-19",
+      "type": "Rodaje",
+      "title": "Rodaje suave 6 km",
+      "distance_km": 6,
+      "pace_target": "7:30",
+      "expected_time": "0:45:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Terreno plano. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-20",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2027-01-21",
+      "type": "Calidad",
+      "title": "Calidad 6 km: 3×7' a ritmo de carrera",
+      "distance_km": 6,
+      "pace_target": "7:00",
+      "expected_time": "0:42:00",
+      "shoe": "Adidas Adizero Boston 13",
+      "notes": "Garmin: 1.5 km fáciles → 3×(7' ritmo de carrera FC 160–168 + 2' fácil) → 1 km fácil. Calidad controlada: sensación de 'cómodamente duro', sin sprint. Con esto decides el calzado de carrera: si los Boston 13 se sintieron bien, van a la carrera; si no, Nimbus. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: Adidas Adizero Boston 13."
+    },
+    {
+      "date": "2027-01-22",
+      "type": "Fuerza",
+      "title": "Piernas suaves y estables (rodillas e isquios)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo."
+    },
+    {
+      "date": "2027-01-24",
+      "type": "Tirada larga",
+      "title": "Larga 13 km",
+      "distance_km": 13,
+      "pace_target": "7:30",
+      "expected_time": "1:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Tirada más larga del bloque: ritmo muy fácil, pausas de caminata si las necesitas, y mucha agua. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-26",
+      "type": "Rodaje",
+      "title": "Rodaje suave 5 km",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Descarga. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-27",
+      "type": "Fuerza",
+      "title": "Tren superior, core y glúteos (sin cargar rodillas)",
+      "duration_min": 22,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2027-01-28",
+      "type": "Rodaje + rectas",
+      "title": "Rodaje suave 5 km + 4×20\" rectas",
+      "distance_km": 5,
+      "pace_target": "7:30",
+      "expected_time": "0:37:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Garmin: 4.5 km fáciles → 4×(20\" rectas relajadas + 40\" caminando) → trote suave para cerrar. Las rectas son rápidas pero sueltas, sin tensión; si la rodilla se hace notar, sáltalas. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-01-29",
+      "type": "Fuerza",
+      "title": "Piernas suaves, versión de mantenimiento",
+      "duration_min": 18,
+      "videos": [
+        {
+          "title": "Piernas amigable con rodillas (Caroline Girvan, ~20 min)",
+          "url": "https://www.youtube.com/watch?v=qdYGi4XsoE8"
+        }
+      ],
+      "notes": "Isométricos de isquios (puente sostenido, presión de talones), elevación de talones y glúteo. Sentadilla solo a poca profundidad y solo si la rodilla amanece en 0–1/10. Salta lo que moleste. Viernes: así llegas con 2 días de margen a la tirada del domingo. Una serie menos que la semana anterior."
+    },
+    {
+      "date": "2027-01-31",
+      "type": "Tirada larga",
+      "title": "Larga 10 km",
+      "distance_km": 10,
+      "pace_target": "7:30",
+      "expected_time": "1:15:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Descarga: baja el volumen para llegar fresco. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-02-02",
+      "type": "Rodaje",
+      "title": "Rodaje suave 4 km",
+      "distance_km": 4,
+      "pace_target": "7:30",
+      "expected_time": "0:30:00",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Muy suave. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-02-03",
+      "type": "Fuerza",
+      "title": "Fuerza muy ligera: tren superior y core",
+      "duration_min": 15,
+      "videos": [
+        {
+          "title": "foodspring España: tren superior con mancuernas, 20 min",
+          "url": "https://www.youtube.com/watch?v=F5WXdVujdbA"
+        },
+        {
+          "title": "Jamie's Running: core para corredores, 15 min (opcional)",
+          "url": "https://www.youtube.com/watch?v=B6zHSWK5YRU"
+        }
+      ],
+      "notes": "Piernas sin carga para llegar fresco al jueves. Añade 2×30 s de puente de glúteo isométrico. El video de core es opcional."
+    },
+    {
+      "date": "2027-02-04",
+      "type": "Rodaje + rectas",
+      "title": "Rodaje suave 3 km + 4×20\" rectas",
+      "distance_km": 3,
+      "pace_target": "7:30",
+      "expected_time": "0:22:30",
+      "shoe": "ASICS Nimbus 27",
+      "notes": "Garmin: 2.5 km fáciles → 4×(20\" rectas relajadas + 40\" caminando) → trote suave para cerrar. Las rectas son rápidas pero sueltas, sin tensión; si la rodilla se hace notar, sáltalas. Si la rodilla o los isquios pasan de 2/10, termina ahí y repite esa semana. Tenis: ASICS Nimbus 27."
+    },
+    {
+      "date": "2027-02-07",
+      "type": "Carrera",
+      "title": "15K New Balance",
+      "distance_km": 15,
+      "shoe": "Adidas Adizero Boston 13 o ASICS Nimbus 27 (se decide tras la semana 16)",
+      "notes": "Desayuna 3 h antes, entrada en calor de 5' caminando y trote suave, y toma agua en cada punto. Pausas de caminata si las necesitas. Meta: cruzar la meta sin molestias en rodillas e isquios. Si algo pasa de 2/10, camina y termina con calma."
     }
   ]
 }
